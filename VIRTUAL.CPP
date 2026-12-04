@@ -39,8 +39,8 @@ cout<<"\n Function: Artificial Intelligence";
 void main()
 {
 clrscr();
-cout<<"\n Jayasri R ";
-cout<<"\n TU6263210311047";
+cout<<"\n Basheeha";
+cout<<"\n TU6263210311013";
 DS jai;
 jai.oops();
 jai.psc();
