@@ -21,8 +21,8 @@ cout<<"\n Function: Problem Solving using C";
 void main()
 {
 clrscr();
-cout<<"Jayasri R \n";
-cout<<"TU6263210311047 \n";
+cout<<"Basheeha \n";
+cout<<"TU6263210311013 \n";
 BCA jai;
 jai.oops();
 jai.psc();
