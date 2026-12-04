@@ -32,8 +32,8 @@ void main()
 {
 clrscr();
 cout<<" \n Enter detils";
-cout<<" \n Jayasri R";
-cout<<" \n TU6263210311047";
+cout<<" \n Basheeha ";
+cout<<" \n TU6263210311013";
 employee e1;
 e1.getdata();
 e1.calculate();
