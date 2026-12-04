@@ -5,8 +5,8 @@ void main()
 int m1,m2,m3,total,avg;
 char no[15],name[30];
 clrscr();
-cout<<"Jayasri R \n";
-cout<<"TU6263210311047 \n";
+cout<<"Basheeha \n";
+cout<<"TU6263210311013 \n";
 cout<<"Takshashila University \n";
 cout<<"Ongur, Tindivanam \n";
 cout<<"------------------- \n";
