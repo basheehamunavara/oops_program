@@ -27,8 +27,8 @@ void main()
 {
 Fibonacci f;
 clrscr();
-cout<<"Jayasri R \n";
-cout<<"TU6263210311047 \n";
+cout<<"Basheeha \n";
+cout<<"TU6263210311013 \n";
 cout<<"FIBONACCI SERIES PROGRAM \n";
 cout<<"--------------------- \n";
 f.getdata();
