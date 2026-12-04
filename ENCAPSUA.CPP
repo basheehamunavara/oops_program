@@ -32,8 +32,8 @@ cout<<"\nTotal Balance:"<<balance;
 void main()
 {
 clrscr();
-cout<<"\n Jayasri R";
-cout<<"\n TU6263210311047 ";
+cout<<"\n Basheeha";
+cout<<"\n TU6263210311013 ";
 bank b1;
 b1.getdata();
 b1.deposit();
