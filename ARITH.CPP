@@ -63,8 +63,8 @@ cout<<" The Modulas value is \n"<<c;
 void main()
 {
 clrscr();
-cout<<"Jayasri R \n";
-cout<<"TU6263210311047 \n";
+cout<<"Basheeha \n";
+cout<<"TU6263210311013 \n";
 arithmetic ar;
 ar.add();
 ar.sub();
