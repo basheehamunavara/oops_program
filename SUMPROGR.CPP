@@ -3,8 +3,8 @@
 void main()
 {
 int n, sum =0 ,i;
-cout<<"Jayasri R \n";
-cout<<"TU6263210311047 \n";
+cout<<"Basheeha \n";
+cout<<"TU6263210311013 \n";
 cout<<"Sum of N Number \n";
 cout<<"------------------ \n";
 cout<<"Enter the Number \n";
